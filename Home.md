@@ -14,6 +14,8 @@ For more details on LTLstack and its theoretical basis, please refer to [2].
 
 JESSIE is a robot system that enables clinicians to create customizable robot programs for social robots. The system consists of a tangible programming language that uses control synthesis methods such that clinicians, who may not have prior programming experience, can customize therapies for individuals with mild cognitive impairment (MCI). Robot behaviors abstract to high-level actions that may be easier to understand, especially for those who may not have experience with programming robots. 
 
+![System overview](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/Images/system_overview.jpg)
+
 Jessie is comprised of three main components:
 * ROS nodes
 * LTLstack for controller synthesis
