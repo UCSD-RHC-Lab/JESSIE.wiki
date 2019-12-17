@@ -36,7 +36,7 @@ Jessie can be implemented on any robot that uses ROS. Updated system requirement
 Installation instructions for LTLstack and its dependency slugs are explained in the attached [LTLstack Installation file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/LTLstack_Installation.pdf).
 
 ## LTLstack Tutorials
-The [wiki for LTLstack](https://github.com/VerifiableRobotics/LTL_stack/wiki) and included [LTLstack documentation file](https://github.com/UCSD-RHC-Lab/Jessie/blob/master/Documentation/LTLstack_documentation.pdf) both contain a tutorial overview for starting out with LTLstack.
+The [wiki for LTLstack](https://github.com/VerifiableRobotics/LTL_stack/wiki) and included [LTLstack documentation file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/LTLstack_documentation.pdf) both contain a tutorial overview for starting out with LTLstack.
 
 ## Creating a Program with JESSIE
 Our tangible language encompasses two kinds of cards: activities (blue) and sensors (orange). Activity cards represent the behavior and actions that Kuri can perform, and sensor cards represent the stimuli that Kuri should respond to.
@@ -53,7 +53,7 @@ In the following example of a program made by a clinician, the robot starts off 
 
 ![JESSIE program example](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/Images/program_example.png)
 
-A full list of cards and descriptions can be found in the [Activity Modules Overview file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Tangible_Materials/Activity_Modules_Overview.pdf).
+A full list of cards and descriptions can be found in the [Activity_Modules_Overview file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Tangible_Materials/Activity_Modules_Overview.pdf).
 
 ## Converting the Card Program to an LTL Specification
 
@@ -70,7 +70,7 @@ Note that the `output_directory` argument is optional. If unspecified, the speci
 # File Structure and Extending Robot Behavior
 
 ## Proposition Nodes
-Programmers can extend the possible robot behaviors (activities and sensor modules) by implementing new ROS nodes. A proposition node can be written by following the [tutorial on the ROS website](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29), or by following step 5 in the [LTLstack documentation file](https://github.com/UCSD-RHC-Lab/Jessie/blob/master/Documentation/LTLstack_documentation.pdf). Note that these nodes must be added to the YAML file, as described in the [LTLstack wiki page](https://github.com/VerifiableRobotics/LTL_stack/wiki).
+Programmers can extend the possible robot behaviors (activities and sensor modules) by implementing new ROS nodes. A proposition node can be written by following the [tutorial on the ROS website](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29), or by following step 5 in the [LTLstack documentation file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/LTLstack_documentation.pdf). Note that these nodes must be added to the YAML file, as described in the [LTLstack wiki page](https://github.com/VerifiableRobotics/LTL_stack/wiki).
 
 Additionally, ROS nodes for propositions follow a particular pattern. Examples of complete nodes that we used for JESSIE can be found in the [proposition_nodes folder](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Code_Materials/proposition_nodes) under the [Code_Materials directory](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Code_Materials). Below, we explain each part of the file, using the Whistle node ([whistle.py](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Code_Materials/proposition_nodes/whistle.py)) as we implemented in Python 2.
 
@@ -129,7 +129,7 @@ The desired robot behavior is specified under the while loop and will be execute
 
 ## LTLstack Packages
 
-To create a new LTLstack package, follow steps 6 and 7 in the [LTLstack documentation file](https://github.com/UCSD-RHC-Lab/Jessie/blob/master/Documentation/LTLstack_documentation.pdf). To run it, follow step 8. Programmers can write slugs specification files to specify the order of execution of activity nodes as well as map sensor nodes to activities. For more information on writing slugs files, see the attached [Slugs_Extensible_GR(1)_Synthesis file](https://github.com/UCSD-RHC-Lab/Jessie/blob/master/Documentation/Slugs_Extensible_GR(1)_Synthesis.pdf). Full examples of slugs files can be found in the [mci_ltl folder](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Code_Materials/mci_ltl) under the [Code_Materials directory}(https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Code_Materials). Below, we explain the parts of the structured slugs file that the programmer can change to alter the robot's behavior.
+To create a new LTLstack package, follow steps 6 and 7 in the [LTLstack documentation file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/LTLstack_documentation.pdf). To run it, follow step 8. Programmers can write slugs specification files to specify the order of execution of activity nodes as well as map sensor nodes to activities. For more information on writing slugs files, see the attached [Slugs_Extensible_GR(1)_Synthesis file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/Slugs_Extensible_GR(1)_Synthesis.pdf). Full examples of slugs files can be found in the [mci_ltl folder](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Code_Materials/mci_ltl) under the [Code_Materials directory](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Code_Materials). Below, we explain the parts of the structured slugs file that the programmer can change to alter the robot's behavior.
 
 In order to change the order of activity nodes as well as the robot's reactions, programmers can add propositions under the [SYS_TRANS] section. Below is the aforementioned example written out in structured slugs.
 
