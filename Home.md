@@ -33,7 +33,7 @@ We provide an implementation of this system for the Kuri and Turtlebot 2 robots,
 Jessie can be implemented on any robot that uses ROS. Updated system requirements and dependencies for installing LTLstack can be found on the [LTLstack wiki page](https://github.com/VerifiableRobotics/LTL_stack/wiki).
 
 ## Installation
-Installation instructions for LTLstack and its dependency slugs are explained in the attached [LTLstack Installation file](https://github.com/UCSD-RHC-Lab/Jessie/blob/master/Documentation/LTLstack_installation.pdf).
+Installation instructions for LTLstack and its dependency slugs are explained in the attached [LTLstack Installation file](https://github.com/UCSD-RHC-Lab/JESSIE/blob/master/Documentation/LTLstack_Installation.pdf).
 
 ## LTLstack Tutorials
 The [wiki for LTLstack](https://github.com/VerifiableRobotics/LTL_stack/wiki) and included [LTLstack documentation file](https://github.com/UCSD-RHC-Lab/Jessie/blob/master/Documentation/LTLstack_documentation.pdf) both contain a tutorial overview for starting out with LTLstack.
