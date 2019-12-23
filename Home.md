@@ -2,7 +2,7 @@ Welcome to the JESSIE (Just Express Specifications, Synthesize, and Interact) wi
 
 Here we provide an overview of the system, describe how to get started, and explain the structure of our files.
 
-If you are interested in learning more, or if you use this system in your work, please refer to [1].
+If you are interested in learning more, or if you use this system in your work, please cite and refer to [1].
 
 For more details on LTLstack and its theoretical basis, please refer to [2].
 
