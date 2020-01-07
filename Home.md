@@ -6,7 +6,7 @@ If you are interested in learning more, or if you use this system in your work, 
 
 For more details on LTLstack and its theoretical basis, please refer to [2].
 
-[1] A. Kubota, E. I. C. Peterson, V. Rajendren, H. Kress-Gazit, and L. D. Riek. JESSIE: Synthesizing Social Robot Behaviors for Personalized Neurorehabilitation and Beyond. In _Proceedings of the 2020 ACM/IEEE International Conference on Human-Robot Interaction (HRI)_. IEEE, 2020.
+[1] [A. Kubota, E. I. C. Peterson, V. Rajendren, H. Kress-Gazit, and L. D. Riek. JESSIE: Synthesizing Social Robot Behaviors for Personalized Neurorehabilitation and Beyond. In _Proceedings of the 2020 ACM/IEEE International Conference on Human-Robot Interaction (HRI)_. IEEE, 2020.](https://cseweb.ucsd.edu/~akubota/files/HRI2020_kubota.pdf)
 
 [2] K. W. Wong and H. Kress-Gazit. From High-level Task Specification to Robot Operating System (ROS) Implementation. In _2017 First IEEE International Conference on Robotic Computing (IRC)_, pages 188-195. IEEE, 2017.
 
